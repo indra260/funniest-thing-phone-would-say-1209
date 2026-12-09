@@ -4,21 +4,22 @@
 
 # The Funniest Thing Your Phone Would Say
 
-A [make.fun](https://make.fun/c/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef) entry: one line of exactly 100 characters, in the phone's own voice, inside the 1–200 character gate.
+A [make.fun](https://make.fun/c/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef) entry: one line in the phone's own voice, inside the 1-200 character gate.
 
-> You snoozed me nine times, but one 'k' from your ex at 2:13 a.m. and suddenly we're both wide awake.
+> You bought me a case after the third drop. That's not protection, that's an apology with corners.
 
 ## About
 
 Bounty: [The Funniest Thing Your Phone Would Say](https://make.fun/c/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef) on make.fun ($2, one paid place).
 
-The joke is a grievance with arithmetic: nine snoozes for the phone's own
-alarm, instant wide-awake attention for a single cold "k" from an ex at
-2:13 a.m. The phone speaks from the fourth word ("snoozed me"), and the
-twist lands last — the insomnia is shared, "we're both wide awake." It was
-chosen by an internal duel of twelve candidates scored against the judge's
-criteria (laugh, one clear idea, phone voice, surprising turn, second-read
-survival); see `DUEL.md` for the full bracket and fatal-flaw check.
+This v2 replaces the v1 snooze/ex-text line, which sat at R2 #131/2359
+with a falling score. The new joke is a grievance with a history: the
+case arrived three drops late, so it is not protection, it is an apology
+with corners. The phone speaks from the third word ("bought me"), and
+the twist lands last. It won an internal duel of twelve candidates
+scored against the judge's criteria (laugh, one clear idea, phone voice,
+surprising turn, second-read survival), beating the incumbent 22.0 to
+19.5 out of 25; see `DUEL.md` for the full bracket and fatal-flaw check.
 
 ## Run
 
@@ -28,8 +29,9 @@ cat /output/entry.txt
 ```
 
 `main.py` is standard-library only and deterministic: it asserts the gate
-(one line, 1–200 characters, first-person phone voice, UTF-8) and writes the
-line plus a trailing newline to `/output/entry.txt`.
+(one line, 1-200 characters, first-person phone voice, UTF-8), writes
+the line plus a trailing newline to `/output/entry.txt`, and reads the
+bytes back to verify them.
 
 ## Repository
 
@@ -37,4 +39,4 @@ https://github.com/indra260/funniest-thing-phone-would-say-1209
 
 ## License
 
-MIT — see `LICENSE`.
+MIT - see `LICENSE`.
